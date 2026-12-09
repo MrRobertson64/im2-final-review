@@ -39,22 +39,75 @@ function trail(s){
  head.append(elt('p','eyebrow','✦  '+pages(s)+'  ·  '+s.title),elt('h1',null,name),elt('p','source-line',blurb));
  head.children[1].id='dest-title';head.children[1].tabIndex=-1;dest.append(head);
  const grid=elt('div','trail-grid'), nav=elt('nav','trail-nav'), runes=elt('div','runes'), puzzle=elt('article','puzzle');
- nav.setAttribute('aria-label','Choose a problem');nav.append(elt('p','eyebrow small','FIELD NOTES'),elt('h2',null,'Choose a puzzle'),runes,elt('p',null,'Try it on paper before opening the first clue. Use degree mode for trigonometry.'));
+ nav.setAttribute('aria-label','Choose a problem');nav.append(elt('p','eyebrow small','FIELD NOTES'),elt('h2',null,'Choose a puzzle'),runes,elt('p',null,'Try it on paper first. Click once to read a hint, then click again to see the math for that step. Use degree mode for trigonometry.'));
  grid.append(nav,puzzle);dest.append(grid);
  const end=elt('div','trail-end');end.append(anchor('Return to the map','#map'));if(sections[idx+1])end.append(anchor('Next destination: '+LAND[idx+1][0],'#'+sections[idx+1].id));dest.append(end);
  function paint(p){
    for(const b of runes.children)b.setAttribute('aria-current',b.dataset.n===String(p.number)?'true':'false');
    puzzle.replaceChildren(elt('p','eyebrow small','PUZZLE '+p.number+' OF '+s.problems.length),elt('h2',null,'Problem '+p.number),elt('p','prompt',p.prompt));
-   const list=elt('ol','clue-list'), status=elt('p');status.setAttribute('role','status');status.setAttribute('aria-live','polite');status.className='sr';
-   const rows=p.steps.map(text=>{const li=elt('li',null,text);li.hidden=true;list.append(li);return li;});
-   const answer=elt('div','answer');answer.hidden=true;answer.append(elt('p','eyebrow','✦  CHEST OPENED · FINAL ANSWER'),elt('p',null,p.answer));puzzle.append(list,answer,status);
-   const controls=elt('div','actions'), next=elt('button','action primary','Reveal first clue'), reset=elt('button','action','Hide clues');reset.hidden=true;
-   next.type=reset.type='button';controls.append(next,reset);puzzle.append(controls);let count=0;
-   next.addEventListener('click',()=>{
-     if(count<rows.length){rows[count++].hidden=false;reset.hidden=false;status.textContent='Clue '+count+' revealed.';next.textContent=count===rows.length?'Reveal final answer':'Reveal next clue';}
-     else{answer.hidden=false;next.disabled=true;next.textContent='Answer revealed';status.textContent='Final answer revealed.';reset.focus({preventScroll:true});}
+   const list = elt('ol', 'clue-list');
+   list.setAttribute('role', 'list');
+   const status = elt('p', 'sr');
+   status.setAttribute('role', 'status');
+
+   const rows = p.steps.map(({ hint, math }) => {
+     const row = elt('li');
+     const pair = elt('div', 'step-pair');
+     const clue = elt('div', 'step-clue');
+     const work = elt('div', 'step-math');
+     clue.append(elt('span', 'step-label', 'Hint'), elt('p', null, hint));
+     work.append(elt('span', 'step-label', 'Math'), elt('p', null, math));
+     row.hidden = work.hidden = true;
+     pair.append(clue, work);
+     row.append(pair);
+     list.append(row);
+     return { row, work, hint, math };
    });
-   reset.addEventListener('click',()=>{rows.forEach(r=>r.hidden=true);count=0;answer.hidden=true;next.disabled=false;next.textContent='Reveal first clue';reset.hidden=true;status.textContent='Clues hidden.';next.focus({preventScroll:true});});
+
+   const answer = elt('div', 'answer');
+   answer.hidden = true;
+   answer.append(elt('p', 'eyebrow', '✦  CHEST OPENED · FINAL ANSWER'), elt('p', null, p.answer));
+   puzzle.append(list, answer, status);
+   const controls = elt('div', 'actions');
+   const next = elt('button', 'action primary', 'Reveal first hint');
+   const reset = elt('button', 'action', 'Reset solution');
+   reset.hidden = true;
+   next.type = reset.type = 'button';
+   controls.append(next, reset);
+   puzzle.append(controls);
+
+   let stepIndex = 0;
+   next.addEventListener('click', () => {
+     const step = rows[stepIndex];
+     if (!step) {
+       answer.hidden = false;
+       next.disabled = true;
+       next.textContent = 'Answer revealed';
+       status.textContent = 'Final answer. ' + p.answer;
+       reset.focus({ preventScroll: true });
+     } else if (step.row.hidden) {
+       step.row.hidden = false;
+       reset.hidden = false;
+       next.textContent = 'Reveal math';
+       status.textContent = 'Step ' + (stepIndex + 1) + ' hint. ' + step.hint;
+     } else {
+       step.work.hidden = false;
+       stepIndex += 1;
+       next.textContent = stepIndex === rows.length ? 'Reveal final answer' : 'Reveal next hint';
+       status.textContent = 'Step ' + stepIndex + ' math. ' + step.math;
+     }
+   });
+
+   reset.addEventListener('click', () => {
+     for (const { row, work } of rows) row.hidden = work.hidden = true;
+     stepIndex = 0;
+     answer.hidden = true;
+     next.disabled = false;
+     next.textContent = 'Reveal first hint';
+     reset.hidden = true;
+     status.textContent = 'Solution reset.';
+     next.focus({ preventScroll: true });
+   });
  }
  for(const p of s.problems){const b=elt('button',null,p.number);b.type='button';b.dataset.n=p.number;b.setAttribute('aria-label','Problem '+p.number);b.addEventListener('click',()=>paint(p));runes.append(b);}
  paint(s.problems[0]);

@@ -11,9 +11,14 @@
           "number": 1,
           "prompt": "Find x in the right triangle with hypotenuse 3.1 and angle 22°. Round to the nearest tenth.",
           "steps": [
-            "Relative to 22°, x is the adjacent leg and 3.1 is the hypotenuse.",
-            "cos(22°) = x/3.1.",
-            "Multiply by 3.1: x = 3.1 cos(22°) ≈ 2.874."
+            {
+              "hint": "Identify the sides relative to the given angle, then choose a trig ratio.",
+              "math": "x is adjacent, and 3.1 is the hypotenuse.\ncos(22°) = x/3.1"
+            },
+            {
+              "hint": "Multiply both sides by the hypotenuse and evaluate in degree mode.",
+              "math": "x = 3.1 cos(22°) ≈ 2.874"
+            }
           ],
           "answer": "x ≈ 2.9"
         },
@@ -21,9 +26,22 @@
           "number": 2,
           "prompt": "Factor 5x² − 3x − 2 completely.",
           "steps": [
-            "Find two numbers with product −10 and sum −3: −5 and 2.",
-            "Rewrite as 5x² − 5x + 2x − 2.",
-            "Group: 5x(x − 1) + 2(x − 1)."
+            {
+              "hint": "Find two numbers whose product is the first coefficient times the constant and whose sum is the middle coefficient.",
+              "math": "(−5)(2) = −10\n−5 + 2 = −3"
+            },
+            {
+              "hint": "Use those two numbers to split the middle term.",
+              "math": "5x² − 3x − 2 = 5x² − 5x + 2x − 2"
+            },
+            {
+              "hint": "Group the first two and last two terms. Factor each group.",
+              "math": "5x(x − 1) + 2(x − 1)"
+            },
+            {
+              "hint": "Factor out the common binomial.",
+              "math": "(5x + 2)(x − 1)"
+            }
           ],
           "answer": "(5x + 2)(x − 1)"
         },
@@ -31,9 +49,18 @@
           "number": 3,
           "prompt": "Find the vertex and Mirror Line of y = (x − 5)² − 18.",
           "steps": [
-            "The squared expression is zero when x = 5.",
-            "At x = 5, y = −18.",
-            "The vertical line through the vertex is x = 5."
+            {
+              "hint": "Find the x-value that makes the squared expression zero.",
+              "math": "x − 5 = 0\nx = 5"
+            },
+            {
+              "hint": "Substitute that value into the equation to find the height of the vertex.",
+              "math": "y = (5 − 5)² − 18 = −18\nVertex (5, −18)"
+            },
+            {
+              "hint": "Write the equation of the vertical line through the vertex.",
+              "math": "Mirror Line: x = 5"
+            }
           ],
           "answer": "Vertex (5, −18); Mirror Line x = 5."
         },
@@ -41,8 +68,10 @@
           "number": 4,
           "prompt": "HIJ is dilated by a scale factor of 5. If JH = 17, find J′H′.",
           "steps": [
-            "A dilation multiplies all lengths by the scale factor.",
-            "J′H′ = 5(17)."
+            {
+              "hint": "Multiply the original side length by the scale factor to get the image side length.",
+              "math": "J′H′ = 5(JH) = 5(17) = 85"
+            }
           ],
           "answer": "J′H′ = 85"
         },
@@ -50,9 +79,18 @@
           "number": 5,
           "prompt": "Fill in the missing proof step for AD ≅ CD.",
           "steps": [
-            "AB ≅ CB is given; BD ≅ BD by the reflexive property.",
-            "The angle bisector gives ∠ABD ≅ ∠CBD.",
-            "The equal angles are included between the equal sides, so use SAS. Then AD ≅ CD by CPCTC."
+            {
+              "hint": "Record the given congruent sides and the side shared by both triangles.",
+              "math": "AB ≅ CB (given)\nBD ≅ BD (reflexive property)"
+            },
+            {
+              "hint": "Use the angle bisector to identify a pair of congruent angles.",
+              "math": "∠ABD ≅ ∠CBD"
+            },
+            {
+              "hint": "Check where the angle sits relative to the two sides and choose a congruence theorem.",
+              "math": "△ABD ≅ △CBD by SAS\nTherefore AD ≅ CD by CPCTC."
+            }
           ],
           "answer": "Step 4: △ABD ≅ △CBD by SAS."
         }
@@ -70,9 +108,14 @@
           "number": 1,
           "prompt": "Find x in the right triangle with hypotenuse 3.1 and angle 22°. Round to the nearest tenth.",
           "steps": [
-            "Relative to 22°, x is the adjacent leg and 3.1 is the hypotenuse.",
-            "cos(22°) = x/3.1.",
-            "Multiply by 3.1: x = 3.1 cos(22°) ≈ 2.874."
+            {
+              "hint": "Identify the sides relative to the given angle, then choose a trig ratio.",
+              "math": "x is adjacent, and 3.1 is the hypotenuse.\ncos(22°) = x/3.1"
+            },
+            {
+              "hint": "Multiply both sides by the hypotenuse and evaluate in degree mode.",
+              "math": "x = 3.1 cos(22°) ≈ 2.874"
+            }
           ],
           "answer": "x ≈ 2.9"
         },
@@ -80,9 +123,22 @@
           "number": 2,
           "prompt": "Factor 5x² − 3x − 2 completely.",
           "steps": [
-            "Find two numbers with product −10 and sum −3: −5 and 2.",
-            "Rewrite as 5x² − 5x + 2x − 2.",
-            "Group: 5x(x − 1) + 2(x − 1)."
+            {
+              "hint": "Find two numbers whose product is the first coefficient times the constant and whose sum is the middle coefficient.",
+              "math": "(−5)(2) = −10\n−5 + 2 = −3"
+            },
+            {
+              "hint": "Use those two numbers to split the middle term.",
+              "math": "5x² − 3x − 2 = 5x² − 5x + 2x − 2"
+            },
+            {
+              "hint": "Group the first two and last two terms. Factor each group.",
+              "math": "5x(x − 1) + 2(x − 1)"
+            },
+            {
+              "hint": "Factor out the common binomial.",
+              "math": "(5x + 2)(x − 1)"
+            }
           ],
           "answer": "(5x + 2)(x − 1)"
         },
@@ -90,9 +146,18 @@
           "number": 3,
           "prompt": "Rewrite y = x² − 10x + 7 in vertex form by completing the square.",
           "steps": [
-            "Half of −10 is −5; (−5)² = 25.",
-            "Add and subtract 25: y = x² − 10x + 25 − 25 + 7.",
-            "Factor the square and combine constants: y = (x − 5)² − 18."
+            {
+              "hint": "Take half the coefficient of x and square it.",
+              "math": "−10 ÷ 2 = −5\n(−5)² = 25"
+            },
+            {
+              "hint": "Add and subtract that square to keep the expression equivalent.",
+              "math": "y = x² − 10x + 25 − 25 + 7"
+            },
+            {
+              "hint": "Factor the perfect-square trinomial and combine the remaining constants.",
+              "math": "y = (x − 5)² − 25 + 7\ny = (x − 5)² − 18"
+            }
           ],
           "answer": "y = (x − 5)² − 18"
         },
@@ -100,8 +165,10 @@
           "number": 4,
           "prompt": "HIJ is dilated by a scale factor of 5. If JH = 17, find J′H′.",
           "steps": [
-            "A dilation multiplies all lengths by the scale factor.",
-            "J′H′ = 5(17)."
+            {
+              "hint": "Multiply the original side length by the scale factor to get the image side length.",
+              "math": "J′H′ = 5(JH) = 5(17) = 85"
+            }
           ],
           "answer": "J′H′ = 85"
         },
@@ -109,9 +176,18 @@
           "number": 5,
           "prompt": "Fill in the missing proof step for AD ≅ CD.",
           "steps": [
-            "AB ≅ CB is given; BD ≅ BD by the reflexive property.",
-            "The angle bisector gives ∠ABD ≅ ∠CBD.",
-            "The equal angles are included between the equal sides, so use SAS. Then AD ≅ CD by CPCTC."
+            {
+              "hint": "Record the given congruent sides and the side shared by both triangles.",
+              "math": "AB ≅ CB (given)\nBD ≅ BD (reflexive property)"
+            },
+            {
+              "hint": "Use the angle bisector to identify a pair of congruent angles.",
+              "math": "∠ABD ≅ ∠CBD"
+            },
+            {
+              "hint": "Check where the angle sits relative to the two sides and choose a congruence theorem.",
+              "math": "△ABD ≅ △CBD by SAS\nTherefore AD ≅ CD by CPCTC."
+            }
           ],
           "answer": "Step 4: △ABD ≅ △CBD by SAS."
         },
@@ -119,9 +195,18 @@
           "number": 6,
           "prompt": "Find the experimental probability that a visitor purchases more than one costume.",
           "steps": [
-            "Count all visitors: 134 + 237 + 7 = 378.",
-            "The favorable group has 7 visitors: 7/378.",
-            "Divide numerator and denominator by 7."
+            {
+              "hint": "Add the counts for all three groups to get the total number of visitors.",
+              "math": "134 + 237 + 7 = 378"
+            },
+            {
+              "hint": "Place the count for visitors who bought more than one costume over the total.",
+              "math": "P(more than one costume) = 7/378"
+            },
+            {
+              "hint": "Reduce the fraction by dividing both parts by their common factor.",
+              "math": "(7 ÷ 7)/(378 ÷ 7) = 1/54"
+            }
           ],
           "answer": "1/54"
         },
@@ -129,8 +214,14 @@
           "number": 7,
           "prompt": "Find x in a triangle with angles 90°, 39°, and (7x − 19)°.",
           "steps": [
-            "The missing angle is 180° − 90° − 39° = 51°.",
-            "Set 7x − 19 = 51, so 7x = 70."
+            {
+              "hint": "Use the triangle angle sum to find the missing angle.",
+              "math": "180° − 90° − 39° = 51°"
+            },
+            {
+              "hint": "Set the variable expression equal to that angle and isolate x.",
+              "math": "7x − 19 = 51\n7x = 70\nx = 10"
+            }
           ],
           "answer": "x = 10"
         },
@@ -138,9 +229,18 @@
           "number": 8,
           "prompt": "Given ℓ ∥ m ∥ n, find x from the diagram with (4x + 20)° and 140°.",
           "steps": [
-            "The angle at line m corresponding to the 140° angle is also 140°.",
-            "That angle and (4x + 20)° form a linear pair: (4x + 20) + 140 = 180.",
-            "Then 4x + 20 = 40, so 4x = 20."
+            {
+              "hint": "Use corresponding angles to carry the given angle to line m.",
+              "math": "Corresponding angle at line m = 140°"
+            },
+            {
+              "hint": "Use the linear pair at line m to write an equation.",
+              "math": "(4x + 20) + 140 = 180"
+            },
+            {
+              "hint": "Subtract to isolate the variable term, then divide.",
+              "math": "4x + 20 = 40\n4x = 20\nx = 5"
+            }
           ],
           "answer": "x = 5"
         },
@@ -148,8 +248,14 @@
           "number": 9,
           "prompt": "Write √50 in simplest radical form.",
           "steps": [
-            "Factor out the largest perfect square: 50 = 25 · 2.",
-            "√50 = √25 · √2."
+            {
+              "hint": "Find the largest perfect square that divides the number under the radical.",
+              "math": "50 = 25 · 2"
+            },
+            {
+              "hint": "Split the radical into two factors and simplify the perfect square.",
+              "math": "√50 = √25 · √2 = 5√2"
+            }
           ],
           "answer": "5√2"
         },
@@ -157,9 +263,18 @@
           "number": 10,
           "prompt": "△EFG is similar to △HIJ. Find JH to the nearest tenth.",
           "steps": [
-            "EF ↔ HI and GE ↔ JH.",
-            "Set JH/31 = 53/17.3.",
-            "JH = 31(53)/17.3 ≈ 94.971."
+            {
+              "hint": "Match corresponding sides by reading the triangle names in order.",
+              "math": "EF ↔ HI\nGE ↔ JH"
+            },
+            {
+              "hint": "Write a proportion using the same triangle order in both ratios.",
+              "math": "JH/31 = 53/17.3"
+            },
+            {
+              "hint": "Multiply both sides by the denominator under JH, then round.",
+              "math": "JH = 31(53)/17.3 ≈ 94.971\nJH ≈ 95.0"
+            }
           ],
           "answer": "JH ≈ 95.0"
         }
@@ -176,8 +291,14 @@
           "number": 1,
           "prompt": "Find angle a next to the 71° angle and name the relationship.",
           "steps": [
-            "The angles are adjacent, and the two outside rays form a straight line.",
-            "a + 71° = 180°."
+            {
+              "hint": "Decide whether the adjacent angles form a straight line.",
+              "math": "Linear pair: a + 71° = 180°"
+            },
+            {
+              "hint": "Subtract the known angle from the straight angle.",
+              "math": "a = 180° − 71° = 109°"
+            }
           ],
           "answer": "a = 109°; linear pair (supplementary)."
         },
@@ -185,8 +306,14 @@
           "number": 2,
           "prompt": "Find the angles b and c in the intersecting-lines diagram.",
           "steps": [
-            "b is vertical to the 126° angle, so they are equal.",
-            "c forms a linear pair with the 126° angle: c = 180° − 126°."
+            {
+              "hint": "Compare angle b with the angle directly across the intersection.",
+              "math": "b = 126° (vertical angles)"
+            },
+            {
+              "hint": "Use the straight line formed by angle c and the marked angle.",
+              "math": "c = 180° − 126° = 54°"
+            }
           ],
           "answer": "b = 126° and c = 54°."
         },
@@ -194,8 +321,14 @@
           "number": 3,
           "prompt": "Find x given m ∥ n and the marked 133° angle.",
           "steps": [
-            "Both marked angles are outside the parallel lines.",
-            "They are on opposite sides of the transversal, so they are congruent."
+            {
+              "hint": "Check whether the marked angles are inside or outside the parallel lines.",
+              "math": "Both x and 133° are exterior angles."
+            },
+            {
+              "hint": "Compare their positions on either side of the transversal.",
+              "math": "Alternate exterior angles are congruent.\nx = 133°"
+            }
           ],
           "answer": "x = 133°; alternate exterior angles."
         },
@@ -203,8 +336,14 @@
           "number": 4,
           "prompt": "Find x given m ∥ n and the marked 106° angle.",
           "steps": [
-            "The angle below line n and right of the transversal forms a linear pair with 106°, so it is 74°.",
-            "That 74° angle corresponds to x, so the two are congruent."
+            {
+              "hint": "At line n, find the angle that forms a linear pair with the marked angle.",
+              "math": "180° − 106° = 74°"
+            },
+            {
+              "hint": "Use the angle in the same position at the other parallel line.",
+              "math": "x = 74° (corresponding angles)"
+            }
           ],
           "answer": "x = 74°."
         },
@@ -212,8 +351,14 @@
           "number": 5,
           "prompt": "Find x in the triangle with a right angle and a 52° angle.",
           "steps": [
-            "x + 90° + 52° = 180°.",
-            "Subtract 90° and 52°."
+            {
+              "hint": "Use the triangle angle sum to write an equation.",
+              "math": "x + 90° + 52° = 180°"
+            },
+            {
+              "hint": "Subtract both known angles.",
+              "math": "x = 180° − 90° − 52° = 38°"
+            }
           ],
           "answer": "x = 38°; triangle angle sum (the acute angles are complementary)."
         }
@@ -230,8 +375,14 @@
           "number": 1,
           "prompt": "Determine whether the two separately drawn triangles are congruent.",
           "steps": [
-            "Match the sides marked with one, two, and three tick marks.",
-            "All three corresponding side pairs are congruent."
+            {
+              "hint": "Match the sides by their tick marks.",
+              "math": "One tick ↔ one tick\nTwo ticks ↔ two ticks\nThree ticks ↔ three ticks"
+            },
+            {
+              "hint": "Choose the theorem that uses those side pairs.",
+              "math": "Three pairs of congruent sides ⇒ congruent triangles by SSS."
+            }
           ],
           "answer": "The triangles are congruent by SSS."
         },
@@ -239,8 +390,14 @@
           "number": 2,
           "prompt": "Determine whether the upper and lower triangles are congruent.",
           "steps": [
-            "The single-tick sides match each other, and so do the double-tick sides.",
-            "Mark the shared segment as a third equal pair: it is congruent to itself by the reflexive property."
+            {
+              "hint": "Match the labeled sides in the upper and lower triangles.",
+              "math": "One tick ↔ one tick\nTwo ticks ↔ two ticks"
+            },
+            {
+              "hint": "Use the shared segment as the third side pair and choose a theorem.",
+              "math": "Shared side ≅ itself (reflexive property)\nThree side pairs ⇒ SSS"
+            }
           ],
           "answer": "The triangles are congruent by SSS."
         },
@@ -248,9 +405,18 @@
           "number": 3,
           "prompt": "Complete the missing parts of the AAS proof for △ABE ≅ △CDE.",
           "steps": [
-            "AB ∥ DC, and AC crosses both lines, so mark ∠BAE and ∠DCE as congruent. Using BD as the transversal gives another valid pair.",
-            "At E, ∠AEB and ∠CED are vertical angles.",
-            "The given AB ≅ DC provides the non-included side needed for AAS."
+            {
+              "hint": "Use the parallel sides and AC as a transversal to find a pair of equal angles.",
+              "math": "∠BAE ≅ ∠DCE (alternate interior angles)\nUsing BD also gives ∠ABE ≅ ∠CDE."
+            },
+            {
+              "hint": "Identify the angle pair at the intersection.",
+              "math": "∠AEB ≅ ∠CED (vertical angles)"
+            },
+            {
+              "hint": "Use the marked side pair with the two angle pairs to finish the proof.",
+              "math": "AB ≅ DC (given)\n△ABE ≅ △CDE by AAS"
+            }
           ],
           "answer": "Step 2: ∠BAE ≅ ∠DCE (or ∠ABE ≅ ∠CDE), alternate interior angles. Step 3: vertical angles are congruent."
         },
@@ -258,10 +424,22 @@
           "number": 4,
           "prompt": "Write a two-column proof for the two triangles split by diagonal AC.",
           "steps": [
-            "AB ≅ CD — Given (double marks).",
-            "BC ≅ DA — Given (single marks).",
-            "AC ≅ CA — Reflexive property.",
-            "△ABC ≅ △CDA — SSS."
+            {
+              "hint": "Record the sides with double tick marks.",
+              "math": "AB ≅ CD (given)"
+            },
+            {
+              "hint": "Record the sides with single tick marks.",
+              "math": "BC ≅ DA (given)"
+            },
+            {
+              "hint": "Use the diagonal as a side in both triangles.",
+              "math": "AC ≅ CA (reflexive property)"
+            },
+            {
+              "hint": "Choose a theorem using the three congruent side pairs.",
+              "math": "△ABC ≅ △CDA by SSS"
+            }
           ],
           "answer": "△ABC ≅ △CDA by SSS."
         }
@@ -278,8 +456,14 @@
           "number": 1,
           "prompt": "Find x beside the 138° exterior angle.",
           "steps": [
-            "The exterior angle and x form a linear pair.",
-            "x + 138° = 180°."
+            {
+              "hint": "Identify the relationship between x and the exterior angle.",
+              "math": "Linear pair: x + 138° = 180°"
+            },
+            {
+              "hint": "Subtract the exterior angle to find x.",
+              "math": "x = 180° − 138° = 42°"
+            }
           ],
           "answer": "x = 42°."
         },
@@ -287,8 +471,14 @@
           "number": 2,
           "prompt": "Use the marking pattern to classify and compare the two triangles.",
           "steps": [
-            "Each triangle has two marked angles and one marked side.",
-            "The marked side is not between the two marked angles, so use AAS, not ASA."
+            {
+              "hint": "Count the marked angles and sides in each triangle.",
+              "math": "Each triangle has 2 marked angles and 1 marked side."
+            },
+            {
+              "hint": "Check whether the side lies between the marked angles, then name the theorem.",
+              "math": "2 angles + 1 non-included side ⇒ AAS congruence"
+            }
           ],
           "answer": "AAS; the triangles can be proven congruent."
         },
@@ -296,8 +486,14 @@
           "number": 3,
           "prompt": "Find two numbers with product 36 and sum 13.",
           "steps": [
-            "Pair the positive factors of 36 and check their sums.",
-            "4 · 9 = 36 and 4 + 9 = 13."
+            {
+              "hint": "List positive factor pairs of 36.",
+              "math": "1 · 36, 2 · 18, 3 · 12, 4 · 9, 6 · 6"
+            },
+            {
+              "hint": "Find which pair adds to 13.",
+              "math": "4 · 9 = 36\n4 + 9 = 13"
+            }
           ],
           "answer": "4 and 9"
         },
@@ -305,8 +501,14 @@
           "number": 4,
           "prompt": "Find the experimental probability that a customer pays by credit card.",
           "steps": [
-            "The total is 56 + 9 + 14 = 79.",
-            "14 of those 79 customers paid by credit card. The fraction does not reduce."
+            {
+              "hint": "Add the counts for every payment method.",
+              "math": "56 + 9 + 14 = 79"
+            },
+            {
+              "hint": "Divide the number of credit-card customers by the total.",
+              "math": "P(credit card) = 14/79"
+            }
           ],
           "answer": "14/79"
         },
@@ -314,9 +516,18 @@
           "number": 5,
           "prompt": "Plot a dilation of the figure by a scale factor of 3 about the origin.",
           "steps": [
-            "Read the original vertices: C(−2, −2), D(2, −3), E(2, 2), F(−2, 1).",
-            "Multiply both coordinates of every point by 3.",
-            "Connect C′–D′–E′–F′–C′ in that order."
+            {
+              "hint": "Read each original vertex as an ordered pair.",
+              "math": "C(−2, −2), D(2, −3)\nE(2, 2), F(−2, 1)"
+            },
+            {
+              "hint": "Multiply both coordinates of each vertex by the scale factor.",
+              "math": "(x, y) → (3x, 3y)\nC′(−6, −6), D′(6, −9)\nE′(6, 6), F′(−6, 3)"
+            },
+            {
+              "hint": "Plot the image points and join them in the original order.",
+              "math": "C′ → D′ → E′ → F′ → C′"
+            }
           ],
           "answer": "C′(−6, −6), D′(6, −9), E′(6, 6), F′(−6, 3)."
         }
@@ -333,8 +544,14 @@
           "number": 1,
           "prompt": "Find the probability of choosing a yellow fruit chew.",
           "steps": [
-            "Count every fruit chew: 6 + 7 + 1 + 1 = 15.",
-            "There is one yellow fruit chew."
+            {
+              "hint": "Add the counts for all four colors.",
+              "math": "6 + 7 + 1 + 1 = 15"
+            },
+            {
+              "hint": "Divide the yellow count by the total.",
+              "math": "P(yellow) = 1/15"
+            }
           ],
           "answer": "1/15"
         },
@@ -342,9 +559,18 @@
           "number": 2,
           "prompt": "△FGH is similar to △IJK. Find KI to the nearest tenth.",
           "steps": [
-            "GH ↔ JK and HF ↔ KI.",
-            "Set KI/19 = 46/13.",
-            "KI = 19(46)/13 ≈ 67.231."
+            {
+              "hint": "Match sides using the order of the letters in the triangle names.",
+              "math": "GH ↔ JK\nHF ↔ KI"
+            },
+            {
+              "hint": "Set up a proportion with the same triangle order in each ratio.",
+              "math": "KI/19 = 46/13"
+            },
+            {
+              "hint": "Multiply to isolate KI and round to the nearest tenth.",
+              "math": "KI = 19(46)/13 ≈ 67.231\nKI ≈ 67.2"
+            }
           ],
           "answer": "KI ≈ 67.2"
         },
@@ -352,8 +578,14 @@
           "number": 3,
           "prompt": "Find x given triangle angles 90°, 57°, and (5x − 7)°.",
           "steps": [
-            "The missing angle is 180° − 90° − 57° = 33°.",
-            "5x − 7 = 33, so 5x = 40."
+            {
+              "hint": "Subtract the two known angles from the triangle angle sum.",
+              "math": "180° − 90° − 57° = 33°"
+            },
+            {
+              "hint": "Set the variable expression equal to the missing angle and solve.",
+              "math": "5x − 7 = 33\n5x = 40\nx = 8"
+            }
           ],
           "answer": "x = 8"
         },
@@ -361,8 +593,14 @@
           "number": 4,
           "prompt": "Determine whether △EFG and △HIJ are similar and explain.",
           "steps": [
-            "In △EFG, ∠G = 180° − 49° − 82° = 49°.",
-            "∠H and ∠J are both 49°, so there are two pairs of equal angles."
+            {
+              "hint": "Find the third angle in △EFG.",
+              "math": "∠G = 180° − 49° − 82° = 49°"
+            },
+            {
+              "hint": "Match the two equal angle measures across the triangles and name the similarity rule.",
+              "math": "∠E ≅ ∠H and ∠G ≅ ∠J\n△EFG ∼ △HIJ by AA"
+            }
           ],
           "answer": "Yes; AA similarity."
         },
@@ -370,9 +608,18 @@
           "number": 5,
           "prompt": "Use the box method to expand (−x + 5)(3x + 6).",
           "steps": [
-            "Put 3x and 6 at the top, and −x and 5 down the side.",
-            "Fill the boxes: (−x)(3x) = −3x², (−x)(6) = −6x, 5(3x) = 15x, and 5(6) = 30.",
-            "Combine −6x and 15x."
+            {
+              "hint": "Put one binomial across the top of the box and the other down the side.",
+              "math": "Top: 3x, 6\nSide: −x, 5"
+            },
+            {
+              "hint": "Multiply the matching row and column terms in each cell.",
+              "math": "(−x)(3x) = −3x²       (−x)(6) = −6x\n5(3x) = 15x               5(6) = 30"
+            },
+            {
+              "hint": "Combine the two linear terms and write the polynomial.",
+              "math": "−6x + 15x = 9x\n−3x² + 9x + 30"
+            }
           ],
           "answer": "−3x² + 9x + 30"
         }
@@ -389,8 +636,14 @@
           "number": 1,
           "prompt": "Find A ∪ B for A = {1, 3, 6, 10} and B = {2, 5, 9, 12}.",
           "steps": [
-            "A union contains all elements in either set.",
-            "List each value once."
+            {
+              "hint": "Use the meaning of union to decide which sets contribute elements.",
+              "math": "A ∪ B = {values in A, in B, or in both}"
+            },
+            {
+              "hint": "Combine the values from both sets, listing each value once.",
+              "math": "A ∪ B = {1, 2, 3, 5, 6, 9, 10, 12}"
+            }
           ],
           "answer": "C. {1, 2, 3, 5, 6, 9, 10, 12}"
         },
@@ -398,8 +651,14 @@
           "number": 2,
           "prompt": "Find x and y from the parallel-lines diagram with 47°.",
           "steps": [
-            "x and 47° are alternate interior angles, so they are equal.",
-            "y and 47° form a linear pair, so y = 180° − 47°."
+            {
+              "hint": "Compare x and the marked angle using the parallel lines.",
+              "math": "x = 47° (alternate interior angles)"
+            },
+            {
+              "hint": "Find y using its linear pair with the marked angle.",
+              "math": "y = 180° − 47° = 133°"
+            }
           ],
           "answer": "x = 47°, y = 133°."
         },
@@ -407,8 +666,14 @@
           "number": 3,
           "prompt": "Find x given triangle angles (7x + 9)°, 60°, and 90°.",
           "steps": [
-            "The third angle is 180° − 60° − 90° = 30°.",
-            "7x + 9 = 30, so 7x = 21."
+            {
+              "hint": "Use the triangle angle sum to find the angle with the variable.",
+              "math": "180° − 60° − 90° = 30°"
+            },
+            {
+              "hint": "Set the variable expression equal to that angle and solve.",
+              "math": "7x + 9 = 30\n7x = 21\nx = 3"
+            }
           ],
           "answer": "x = 3"
         },
@@ -416,8 +681,14 @@
           "number": 4,
           "prompt": "Find the probability that the selected marble is not blue.",
           "steps": [
-            "There are 5 + 6 = 11 yellow or purple marbles.",
-            "The bag has 5 + 6 + 5 = 16 marbles."
+            {
+              "hint": "Count the marbles of the colors that satisfy the event.",
+              "math": "5 yellow + 6 purple = 11 marbles"
+            },
+            {
+              "hint": "Count all marbles, then divide the favorable count by the total.",
+              "math": "Total = 5 + 6 + 5 = 16\nP(not blue) = 11/16"
+            }
           ],
           "answer": "11/16"
         },
@@ -425,8 +696,14 @@
           "number": 5,
           "prompt": "Find m∠FED in the isosceles triangle.",
           "steps": [
-            "EF ≅ ED, so the opposite angles at D and F are equal.",
-            "Both base angles are 64°. The angle at E is 180° − 64° − 64°."
+            {
+              "hint": "Use the equal sides to find the equal angles.",
+              "math": "EF ≅ ED ⇒ ∠EDF ≅ ∠EFD\nBoth base angles measure 64°."
+            },
+            {
+              "hint": "Subtract both base angles from the triangle angle sum.",
+              "math": "m∠FED = 180° − 64° − 64° = 52°"
+            }
           ],
           "answer": "m∠FED = 52°."
         }
@@ -443,8 +720,14 @@
           "number": 1,
           "prompt": "Factor x² + 13x + 36.",
           "steps": [
-            "Look for a factor pair of 36 whose sum is 13.",
-            "4 · 9 = 36 and 4 + 9 = 13."
+            {
+              "hint": "Find a pair of factors of the constant that add to the middle coefficient.",
+              "math": "4 · 9 = 36\n4 + 9 = 13"
+            },
+            {
+              "hint": "Use the two numbers as constants in the binomial factors.",
+              "math": "x² + 13x + 36 = (x + 4)(x + 9)"
+            }
           ],
           "answer": "(x + 4)(x + 9)"
         },
@@ -452,8 +735,14 @@
           "number": 2,
           "prompt": "Find x to the nearest tenth in the right triangle with a 19° angle.",
           "steps": [
-            "Relative to 19°, x is opposite and the leg of length 5 is adjacent.",
-            "tan(19°) = x/5, so x = 5 tan(19°) ≈ 1.722."
+            {
+              "hint": "Identify the sides relative to the given angle and choose a trig ratio.",
+              "math": "x is opposite, and 5 is adjacent.\ntan(19°) = x/5"
+            },
+            {
+              "hint": "Multiply both sides to isolate x, then evaluate in degree mode.",
+              "math": "x = 5 tan(19°) ≈ 1.722\nx ≈ 1.7"
+            }
           ],
           "answer": "x ≈ 1.7"
         },
@@ -461,9 +750,18 @@
           "number": 3,
           "prompt": "Find the tree height to the nearest hundredth of a meter.",
           "steps": [
-            "Victoria’s shadow is 31.25 − 27 = 4.25 m long.",
-            "The right triangles share the angle at the shadow tip, so their height-to-shadow ratios match.",
-            "Set h/31.25 = 1.75/4.25. Then h = 31.25(1.75)/4.25 ≈ 12.86765."
+            {
+              "hint": "Subtract the distance from the tree to Victoria from the full shadow.",
+              "math": "Victoria’s shadow = 31.25 − 27 = 4.25 m"
+            },
+            {
+              "hint": "Use the common angle at the shadow tip to match the similar triangles.",
+              "math": "Both are right triangles with the same angle at the tip, so they are similar by AA."
+            },
+            {
+              "hint": "Write a height-to-shadow proportion and solve for the tree’s height.",
+              "math": "h/31.25 = 1.75/4.25\nh = 31.25(1.75)/4.25 ≈ 12.86765 m"
+            }
           ],
           "answer": "12.87 m"
         },
@@ -471,8 +769,14 @@
           "number": 4,
           "prompt": "Find the probability of randomly choosing a red marble.",
           "steps": [
-            "Six marbles are red out of 6 + 5 + 4 = 15.",
-            "Reduce 6/15 by dividing both numbers by 3."
+            {
+              "hint": "Count all marbles and place the red count over the total.",
+              "math": "Total = 6 + 5 + 4 = 15\nP(red) = 6/15"
+            },
+            {
+              "hint": "Divide the numerator and denominator by a common factor.",
+              "math": "(6 ÷ 3)/(15 ÷ 3) = 2/5"
+            }
           ],
           "answer": "2/5"
         },
@@ -480,9 +784,18 @@
           "number": 5,
           "prompt": "Complete the area model for 5(10b + 6).",
           "steps": [
-            "The first cell is 50b, and 50b ÷ 5 = 10b.",
-            "Multiply 5 · 6 = 30 for the second cell.",
-            "Add the two cells."
+            {
+              "hint": "Divide the first cell by the common side length to find the missing top entry.",
+              "math": "50b ÷ 5 = 10b"
+            },
+            {
+              "hint": "Multiply the common side by the other top entry to find the second cell.",
+              "math": "5 · 6 = 30"
+            },
+            {
+              "hint": "Add the areas of both cells.",
+              "math": "50b + 30"
+            }
           ],
           "answer": "Top blank: 10b. Box blank: 30. Final result: 50b + 30."
         }
@@ -499,9 +812,18 @@
           "number": 1,
           "prompt": "Find x to the nearest tenth in the right triangle with a 66° angle.",
           "steps": [
-            "x is opposite the 66° angle; the leg of length 81 is adjacent.",
-            "tan(66°) = x/81.",
-            "x = 81 tan(66°) ≈ 181.929."
+            {
+              "hint": "Label the sides relative to the given angle.",
+              "math": "x is opposite 66°, and 81 is adjacent."
+            },
+            {
+              "hint": "Write the ratio that uses the opposite and adjacent sides.",
+              "math": "tan(66°) = x/81"
+            },
+            {
+              "hint": "Multiply to isolate x, evaluate in degree mode, and round.",
+              "math": "x = 81 tan(66°) ≈ 181.929\nx ≈ 181.9"
+            }
           ],
           "answer": "x ≈ 181.9"
         },
@@ -509,9 +831,18 @@
           "number": 2,
           "prompt": "Find x to the nearest tenth in the right triangle with a 38° angle.",
           "steps": [
-            "x is opposite 38°, and 13 is the hypotenuse.",
-            "sin(38°) = x/13.",
-            "x = 13 sin(38°) ≈ 8.004."
+            {
+              "hint": "Label the sides relative to the given angle.",
+              "math": "x is opposite 38°, and 13 is the hypotenuse."
+            },
+            {
+              "hint": "Write the ratio that uses the opposite side and the hypotenuse.",
+              "math": "sin(38°) = x/13"
+            },
+            {
+              "hint": "Multiply to isolate x, evaluate in degree mode, and round.",
+              "math": "x = 13 sin(38°) ≈ 8.004\nx ≈ 8.0"
+            }
           ],
           "answer": "x ≈ 8.0"
         },
@@ -519,9 +850,18 @@
           "number": 3,
           "prompt": "Factor 5x² + 6x + 1 completely.",
           "steps": [
-            "Use 5 and 1: their product is 5 and their sum is 6.",
-            "Rewrite as 5x² + 5x + x + 1.",
-            "Group: 5x(x + 1) + 1(x + 1)."
+            {
+              "hint": "Find two numbers whose product is the first coefficient times the constant and whose sum is the middle coefficient.",
+              "math": "5 · 1 = 5\n5 + 1 = 6"
+            },
+            {
+              "hint": "Split the middle term and factor each group.",
+              "math": "5x² + 5x + x + 1\n= 5x(x + 1) + 1(x + 1)"
+            },
+            {
+              "hint": "Factor out the common binomial.",
+              "math": "(5x + 1)(x + 1)"
+            }
           ],
           "answer": "(5x + 1)(x + 1)"
         },
@@ -529,8 +869,14 @@
           "number": 4,
           "prompt": "Which leg is adjacent to angle E in △EVN?",
           "steps": [
-            "The right angle is at V, so EN is the hypotenuse.",
-            "The leg that touches angle E is VE."
+            {
+              "hint": "Identify the side across from the right angle.",
+              "math": "∠V = 90°, so EN is the hypotenuse."
+            },
+            {
+              "hint": "Of the two legs, select the one that touches angle E.",
+              "math": "The legs are VE and VN.\nThe leg adjacent to ∠E is VE."
+            }
           ],
           "answer": "B. VE"
         },
@@ -538,8 +884,14 @@
           "number": 5,
           "prompt": "Factor x² − 25 completely.",
           "steps": [
-            "Recognize the difference of two squares: x² − 5².",
-            "Use a² − b² = (a − b)(a + b)."
+            {
+              "hint": "Express the constant as a perfect square.",
+              "math": "x² − 25 = x² − 5²"
+            },
+            {
+              "hint": "Use the difference-of-squares pattern to factor.",
+              "math": "a² − b² = (a − b)(a + b)\nx² − 5² = (x − 5)(x + 5)"
+            }
           ],
           "answer": "(x − 5)(x + 5)"
         }
@@ -556,9 +908,18 @@
           "number": 1,
           "prompt": "Solve 3(x − 2)² + 5 = 32 using square roots.",
           "steps": [
-            "Subtract 5 and divide by 3: (x − 2)² = 9.",
-            "Take both square roots: x − 2 = ±3.",
-            "Add 2: x = 2 ± 3."
+            {
+              "hint": "Undo the addition and multiplication outside the squared expression.",
+              "math": "3(x − 2)² = 27\n(x − 2)² = 9"
+            },
+            {
+              "hint": "Take both square roots.",
+              "math": "x − 2 = ±3"
+            },
+            {
+              "hint": "Add the same number to both sides and evaluate both possibilities.",
+              "math": "x = 2 ± 3\nx = −1 or x = 5"
+            }
           ],
           "answer": "x = −1 or x = 5."
         },
@@ -566,8 +927,14 @@
           "number": 2,
           "prompt": "Read the Mirror Line from the parabola graph.",
           "steps": [
-            "Read the x-coordinate of the vertex: −4.",
-            "The Mirror Line is vertical through that x-coordinate."
+            {
+              "hint": "Find the vertex on the graph and read its horizontal coordinate.",
+              "math": "The vertex has x-coordinate −4."
+            },
+            {
+              "hint": "Write the equation of the vertical line through the vertex.",
+              "math": "Mirror Line: x = −4"
+            }
           ],
           "answer": "x = −4"
         },
@@ -575,9 +942,18 @@
           "number": 3,
           "prompt": "Find both exact x-values where y = 0 for y = (x + 2)² − 5.",
           "steps": [
-            "Set y = 0: (x + 2)² − 5 = 0.",
-            "Isolate the square: (x + 2)² = 5.",
-            "Take both square roots, x + 2 = ±√5, then subtract 2."
+            {
+              "hint": "Set y equal to zero to find the x-intercepts.",
+              "math": "(x + 2)² − 5 = 0"
+            },
+            {
+              "hint": "Isolate the squared expression.",
+              "math": "(x + 2)² = 5"
+            },
+            {
+              "hint": "Take both square roots and isolate x.",
+              "math": "x + 2 = ±√5\nx = −2 ± √5"
+            }
           ],
           "answer": "x = −2 − √5 or x = −2 + √5."
         },
@@ -585,9 +961,18 @@
           "number": 4,
           "prompt": "Write the parabola with x-intercepts (−2, 0) and (4, 0) through (0, 16) in factored form.",
           "steps": [
-            "Use the roots to write y = a(x + 2)(x − 4).",
-            "Substitute (0, 16): 16 = a(2)(−4) = −8a.",
-            "Divide by −8 to find a = −2."
+            {
+              "hint": "Use the two roots to write the binomial factors, leaving a scale factor.",
+              "math": "y = a(x + 2)(x − 4)"
+            },
+            {
+              "hint": "Substitute the given point to find the scale factor.",
+              "math": "16 = a(0 + 2)(0 − 4) = −8a\na = 16/(−8) = −2"
+            },
+            {
+              "hint": "Put the scale factor into the factored equation.",
+              "math": "y = −2(x + 2)(x − 4)"
+            }
           ],
           "answer": "y = −2(x + 2)(x − 4)"
         },
@@ -595,9 +980,18 @@
           "number": 5,
           "prompt": "Given m ∥ n, find x from the angles (4x + 8)° and (2x + 4)°.",
           "steps": [
-            "At line n, the angle corresponding to (4x + 8)° forms a linear pair with (2x + 4)°.",
-            "Add the two expressions and set the sum to 180: 6x + 12 = 180.",
-            "Then 6x = 168, so x = 28."
+            {
+              "hint": "Move the marked angle to its corresponding position at line n. Check the relationship with the other marked angle.",
+              "math": "At line n, (4x + 8)° and (2x + 4)° form a linear pair."
+            },
+            {
+              "hint": "Add the angle expressions and set their sum equal to a straight angle.",
+              "math": "(4x + 8) + (2x + 4) = 180\n6x + 12 = 180"
+            },
+            {
+              "hint": "Subtract the constant and divide by the coefficient.",
+              "math": "6x = 168\nx = 28"
+            }
           ],
           "answer": "x = 28"
         }
