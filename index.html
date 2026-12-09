@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore an illustrated map of ten Integrated Math II review destinations and reveal worked solutions at your own pace.">
+<title>Final Review Quest · Integrated Math II</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="frame bar-inner"><a class="mark" href="#map"><span class="crest" aria-hidden="true">✧</span><span>Final Review Quest<small>INTEGRATED MATH II</small></span></a><a class="map-back" id="map-back" href="#map" hidden>Return to map</a><span class="week">FIELD GUIDE <b>·</b> WEEK 17</span></div></header>
+<main class="frame" id="main">
+<section id="world" aria-labelledby="world-title">
+  <div class="intro">
+    <p class="eyebrow"><span></span> An adventurer’s field guide <span></span></p>
+    <h1 id="world-title" tabindex="-1">The Final Review Quest</h1>
+    <p class="intro-copy">Ten destinations. Fifty-four puzzles. Choose a place on the map, try the problem on paper, then reveal the clues one at a time.</p>
+  </div>
+  <div class="atlas">
+    <section class="chart" aria-label="Interactive world map">
+      <div class="map-plate">
+        <img src="realm.svg" width="960" height="640" alt="" aria-hidden="true">
+        <div id="pins" class="pins"></div>
+      </div>
+      <p class="caption"><span>✦</span> Select a map marker or a destination in the journal.</p>
+    </section>
+    <aside class="journal" aria-labelledby="journal-title">
+      <p class="eyebrow small">TRAVELER’S LOG</p>
+      <h2 id="journal-title">Destinations</h2>
+      <div class="progress" id="progress" aria-live="polite"></div>
+      <ol id="journal-list"></ol>
+    </aside>
+  </div>
+</section>
+<section id="destination" aria-labelledby="dest-title" hidden></section>
+<div id="message" role="status"></div>
+</main>
+<footer><div class="frame footer-inner"><span>✧ &nbsp; INTEGRATED MATH II</span><span>Practice guide · No submission required</span></div></footer>
+<noscript>Turn on JavaScript to explore the map and open the worked solutions.</noscript>
+</body></html>
