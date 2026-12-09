@@ -119,4 +119,4 @@ function route(){
  else{map();if(lastRoute&&lastRoute!=='map'){$('world-title').focus({preventScroll:true});window.scrollTo(0,0);}}
  lastRoute=id||'map';
 }
-fetch('review.json').then(r=>{if(!r.ok)throw Error();return r.json();}).then(data=>{sections=data.sections;window.addEventListener('hashchange',route);route();}).catch(()=>{$('message').textContent='The review could not load. Refresh the page to try again.';});
+fetch('review.json?v=a91bfb5f31').then(r=>{if(!r.ok)throw Error();return r.json();}).then(data=>{sections=data.sections;window.addEventListener('hashchange',route);route();}).catch(()=>{$('message').textContent='The review could not load. Refresh the page to try again.';});
